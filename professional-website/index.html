@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexus | Innovative Tech Solutions</title>
+    <meta name="description" content="Nexus provides modern software solutions and premium digital experiences.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-theme">
+    <!-- Loader -->
+    <div id="loader" class="loader-container">
+        <div class="loader"></div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast-container" class="toast-container"></div>
+
+    <!-- Header & Nav -->
+    <header id="header" class="header">
+        <nav class="navbar container">
+            <a href="#" class="logo">
+                <i class="fa-solid fa-shapes"></i> Nexus.
+            </a>
+            <div class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="#home" class="nav-link active-link">Home</a></li>
+                    <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+                    <li class="nav-item"><a href="#services" class="nav-link">Services</a></li>
+                    <li class="nav-item"><a href="#portfolio" class="nav-link">Portfolio</a></li>
+                    <li class="nav-item"><a href="#pricing" class="nav-link">Pricing</a></li>
+                    <li class="nav-item"><a href="#faq" class="nav-link">FAQ</a></li>
+                </ul>
+                <!-- Theme Toggle & Contact Button -->
+                <div class="nav-actions">
+                    <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">
+                        <i class="fa-solid fa-sun"></i>
+                    </button>
+                    <a href="#contact" class="btn btn-primary nav-btn">Let's Talk</a>
+                </div>
+            </div>
+            <!-- Mobile Menu Toggle -->
+            <div class="nav-toggle" id="nav-toggle" aria-label="Menu menu">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main">
+        <!-- Hero Section -->
+        <section class="hero section" id="home">
+            <div class="animated-bg"></div>
+            <div class="container hero-container grid">
+                <div class="hero-data scroll-reveal">
+                    <h1 class="hero-title">
+                        Build the <br>
+                        <span class="text-gradient">Future</span> of <br>
+                        <span id="typist-element"></span><span class="cursor">|</span>
+                    </h1>
+                    <p class="hero-subtitle">
+                        We design and engineer digital experiences that look premium, perform flawlessly, and scale intelligently.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#portfolio" class="btn btn-primary glow-btn">Explore Work</a>
+                        <a href="#services" class="btn btn-secondary">Our Services</a>
+                    </div>
+                </div>
+                <div class="hero-images scroll-reveal-right">
+                    <div class="hero-img-container floating-element">
+                        <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Tech Dashboard" class="hero-img">
+                        <div class="glass-card stat-card stat-card-1">
+                            <i class="fa-solid fa-chart-line text-gradient"></i>
+                            <div class="stat-info">
+                                <h3 class="counter" data-target="250">0</h3>
+                                <span>Projects done</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about section" id="about">
+            <div class="container grid about-container">
+                <div class="about-image scroll-reveal-left">
+                    <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="About Us" class="rounded-img shadow-lg">
+                </div>
+                <div class="about-data scroll-reveal-right">
+                    <span class="section-subtitle">Who we are</span>
+                    <h2 class="section-title">Innovating since 2015. <br> Designing for tomorrow.</h2>
+                    <p class="about-description">
+                        We are a team of passionate designers, engineers, and strategists. We combine cutting-edge technology with stunning aesthetics to build products that stand out.
+                    </p>
+                    <div class="about-stats grid">
+                        <div class="stat-item">
+                            <h3 class="counter" data-target="150">0</h3><span>+</span>
+                            <p>Global Clients</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3 class="counter" data-target="99">0</h3><span>%</span>
+                            <p>Satisfaction</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3 class="counter" data-target="24">0</h3><span>/7</span>
+                            <p>Support</p>
+                        </div>
+                    </div>
+                    <a href="#contact" class="btn btn-outline">Read More</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section class="services section bg-alt" id="services">
+            <div class="container">
+                <div class="section-header scroll-reveal">
+                    <span class="section-subtitle">Our Services</span>
+                    <h2 class="section-title">What We Offer</h2>
+                </div>
+                <div class="services-container grid">
+                    <div class="service-card glass-card scroll-reveal">
+                        <div class="service-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                        <h3 class="service-title">Web Development</h3>
+                        <p class="service-description">Modern, responsive, and blazing-fast websites built with the latest web technologies.</p>
+                    </div>
+                    <div class="service-card glass-card scroll-reveal" style="transition-delay: 100ms;">
+                        <div class="service-icon"><i class="fa-solid fa-mobile-screen"></i></div>
+                        <h3 class="service-title">Mobile Apps</h3>
+                        <p class="service-description">Native and cross-platform mobile applications that provide intuitive user experiences.</p>
+                    </div>
+                    <div class="service-card glass-card scroll-reveal" style="transition-delay: 200ms;">
+                        <div class="service-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+                        <h3 class="service-title">UI/UX Design</h3>
+                        <p class="service-description">User-centered design interfaces that captivate your audience and drive engagement.</p>
+                    </div>
+                    <div class="service-card glass-card scroll-reveal">
+                        <div class="service-icon"><i class="fa-solid fa-cloud"></i></div>
+                        <h3 class="service-title">Cloud Solutions</h3>
+                        <p class="service-description">Scalable cloud infrastructure architectures for robust and secure applications.</p>
+                    </div>
+                    <div class="service-card glass-card scroll-reveal" style="transition-delay: 100ms;">
+                        <div class="service-icon"><i class="fa-solid fa-chart-pie"></i></div>
+                        <h3 class="service-title">Digital Marketing</h3>
+                        <p class="service-description">Data-driven marketing strategies to increase your reach and maximize conversions.</p>
+                    </div>
+                    <div class="service-card glass-card scroll-reveal" style="transition-delay: 200ms;">
+                        <div class="service-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                        <h3 class="service-title">Cybersecurity</h3>
+                        <p class="service-description">Comprehensive security audits and implementation to protect your digital assets.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio Section -->
+        <section class="portfolio section" id="portfolio">
+            <div class="container">
+                <div class="section-header scroll-reveal">
+                    <span class="section-subtitle">Portfolio</span>
+                    <h2 class="section-title">Our Recent Work</h2>
+                </div>
+                
+                <div class="portfolio-filters scroll-reveal">
+                    <button class="filter-btn active-filter" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="web">Web</button>
+                    <button class="filter-btn" data-filter="app">App</button>
+                    <button class="filter-btn" data-filter="design">Design</button>
+                </div>
+
+                <div class="portfolio-container grid">
+                    <div class="portfolio-card mix web scroll-reveal">
+                        <div class="portfolio-img-wrap">
+                            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Portfolio 1" class="portfolio-img">
+                            <div class="portfolio-overlay">
+                                <button class="portfolio-popup-btn" data-img="https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80"><i class="fa-solid fa-plus"></i></button>
+                            </div>
+                        </div>
+                        <div class="portfolio-info">
+                            <span class="portfolio-category">Web Development</span>
+                            <h3 class="portfolio-title">Analytics Dashboard</h3>
+                        </div>
+                    </div>
+                    
+                    <div class="portfolio-card mix app scroll-reveal">
+                        <div class="portfolio-img-wrap">
+                            <img src="https://images.unsplash.com/photo-1618761714954-0b8cd0026356?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Portfolio 2" class="portfolio-img">
+                            <div class="portfolio-overlay">
+                                <button class="portfolio-popup-btn" data-img="https://images.unsplash.com/photo-1618761714954-0b8cd0026356?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80"><i class="fa-solid fa-plus"></i></button>
+                            </div>
+                        </div>
+                        <div class="portfolio-info">
+                            <span class="portfolio-category">Mobile App</span>
+                            <h3 class="portfolio-title">Fintech Wallet</h3>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-card mix design scroll-reveal">
+                        <div class="portfolio-img-wrap">
+                            <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Portfolio 3" class="portfolio-img">
+                            <div class="portfolio-overlay">
+                                <button class="portfolio-popup-btn" data-img="https://images.unsplash.com/photo-1561070791-2526d30994b5?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80"><i class="fa-solid fa-plus"></i></button>
+                            </div>
+                        </div>
+                        <div class="portfolio-info">
+                            <span class="portfolio-category">UI/UX Design</span>
+                            <h3 class="portfolio-title">Brand Identity</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section class="testimonials section bg-alt" id="testimonials">
+            <div class="container">
+                <div class="section-header scroll-reveal">
+                    <span class="section-subtitle">Testimonials</span>
+                    <h2 class="section-title">What Our Clients Say</h2>
+                </div>
+                
+                <div class="testimonial-slider scroll-reveal">
+                    <div class="testimonial-track" id="testimonial-track">
+                        <!-- Slide 1 -->
+                        <div class="testimonial-slide glass-card">
+                            <i class="fa-solid fa-quote-left quote-icon"></i>
+                            <p class="testimonial-text">Nexus completely transformed our digital presence. They delivered a product beyond our expectations, ahead of schedule.</p>
+                            <div class="testimonial-author">
+                                <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80" alt="Sarah J." class="author-img">
+                                <div>
+                                    <h4 class="author-name">Sarah Jenkins</h4>
+                                    <span class="author-role">CEO, TechNova</span>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Slide 2 -->
+                        <div class="testimonial-slide glass-card">
+                            <i class="fa-solid fa-quote-left quote-icon"></i>
+                            <p class="testimonial-text">The level of professionalism and design aesthetics is unmatched. Highly recommend them to anyone looking to scale.</p>
+                            <div class="testimonial-author">
+                                <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80" alt="Michael C." class="author-img">
+                                <div>
+                                    <h4 class="author-name">Michael Chang</h4>
+                                    <span class="author-role">Founder, StartupX</span>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Slide 3 -->
+                        <div class="testimonial-slide glass-card">
+                            <i class="fa-solid fa-quote-left quote-icon"></i>
+                            <p class="testimonial-text">Excellent communication and brilliant flawless execution. The website speed and mobile responsiveness are fantastic.</p>
+                            <div class="testimonial-author">
+                                <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80" alt="Emma W." class="author-img">
+                                <div>
+                                    <h4 class="author-name">Emma Watson</h4>
+                                    <span class="author-role">Marketing Dir, Elevate</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="slider-dots" id="slider-dots"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pricing Section -->
+        <section class="pricing section" id="pricing">
+            <div class="container">
+                <div class="section-header scroll-reveal">
+                    <span class="section-subtitle">Pricing</span>
+                    <h2 class="section-title">Choose Your Plan</h2>
+                </div>
+                
+                <div class="pricing-container grid">
+                    <!-- Basic -->
+                    <div class="pricing-card glass-card scroll-reveal">
+                        <div class="pricing-header">
+                            <h3 class="pricing-title">Starter</h3>
+                            <div class="pricing-price">
+                                <span class="currency">$</span>49<span class="period">/mo</span>
+                            </div>
+                        </div>
+                        <ul class="pricing-list">
+                            <li><i class="fa-solid fa-check"></i> 1 Website</li>
+                            <li><i class="fa-solid fa-check"></i> Basic SEO</li>
+                            <li><i class="fa-solid fa-check"></i> 10GB Storage</li>
+                            <li><i class="fa-solid fa-xmark text-muted"></i> Custom Domain</li>
+                            <li><i class="fa-solid fa-xmark text-muted"></i> 24/7 Support</li>
+                        </ul>
+                        <a href="#" class="btn btn-outline btn-block">Get Started</a>
+                    </div>
+                    
+                    <!-- Pro -->
+                    <div class="pricing-card glass-card scroll-reveal popular">
+                        <div class="popular-badge">Most Popular</div>
+                        <div class="pricing-header">
+                            <h3 class="pricing-title">Professional</h3>
+                            <div class="pricing-price text-gradient">
+                                <span class="currency">$</span>99<span class="period">/mo</span>
+                            </div>
+                        </div>
+                        <ul class="pricing-list">
+                            <li><i class="fa-solid fa-check"></i> 5 Websites</li>
+                            <li><i class="fa-solid fa-check"></i> Advanced SEO</li>
+                            <li><i class="fa-solid fa-check"></i> 50GB Storage</li>
+                            <li><i class="fa-solid fa-check"></i> Custom Domain</li>
+                            <li><i class="fa-solid fa-xmark text-muted"></i> Priority Support</li>
+                        </ul>
+                        <a href="#" class="btn btn-primary btn-block glow-btn">Get Started</a>
+                    </div>
+
+                    <!-- Enterprise -->
+                    <div class="pricing-card glass-card scroll-reveal">
+                        <div class="pricing-header">
+                            <h3 class="pricing-title">Enterprise</h3>
+                            <div class="pricing-price">
+                                <span class="currency">$</span>199<span class="period">/mo</span>
+                            </div>
+                        </div>
+                        <ul class="pricing-list">
+                            <li><i class="fa-solid fa-check"></i> Unlimited Websites</li>
+                            <li><i class="fa-solid fa-check"></i> Pro SEO & Analytics</li>
+                            <li><i class="fa-solid fa-check"></i> Unlimited Storage</li>
+                            <li><i class="fa-solid fa-check"></i> Custom Domain</li>
+                            <li><i class="fa-solid fa-check"></i> 24/7 Priority Support</li>
+                        </ul>
+                        <a href="#" class="btn btn-outline btn-block">Get Started</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="faq section bg-alt" id="faq">
+            <div class="container grid faq-container">
+                <div class="faq-data scroll-reveal-left">
+                    <span class="section-subtitle">FAQ</span>
+                    <h2 class="section-title">Frequently Asked Questions</h2>
+                    <p class="faq-description">Can't find the answer you're looking for? Reach out to our customer support team.</p>
+                </div>
+                <div class="faq-list scroll-reveal-right">
+                    <div class="accordion-item glass-card">
+                        <div class="accordion-header">
+                            <h3 class="accordion-title">What services do you provide?</h3>
+                            <i class="fa-solid fa-chevron-down accordion-icon"></i>
+                        </div>
+                        <div class="accordion-content">
+                            <p>We provide full-stack web development, mobile app creation, UI/UX design, and digital marketing services to help your business grow online.</p>
+                        </div>
+                    </div>
+                    <div class="accordion-item glass-card">
+                        <div class="accordion-header">
+                            <h3 class="accordion-title">How long does a project take?</h3>
+                            <i class="fa-solid fa-chevron-down accordion-icon"></i>
+                        </div>
+                        <div class="accordion-content">
+                            <p>Project timelines depend on the scope and complexity. A standard website takes 2-4 weeks, while custom web applications can take 2-4 months.</p>
+                        </div>
+                    </div>
+                    <div class="accordion-item glass-card">
+                        <div class="accordion-header">
+                            <h3 class="accordion-title">Do you offer post-launch support?</h3>
+                            <i class="fa-solid fa-chevron-down accordion-icon"></i>
+                        </div>
+                        <div class="accordion-content">
+                            <p>Yes, we offer various maintenance plans to ensure your product remains secure, up-to-date, and performs smoothly after launch.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact section" id="contact">
+            <div class="container">
+                <div class="section-header scroll-reveal">
+                    <span class="section-subtitle">Get in Touch</span>
+                    <h2 class="section-title">Let's Discuss Your Project</h2>
+                </div>
+                
+                <div class="contact-container grid">
+                    <div class="contact-info scroll-reveal-left">
+                        <div class="contact-card glass-card">
+                            <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+                            <div>
+                                <h3>Location</h3>
+                                <p>123 Innovation Drive, Tech City, CA 94103</p>
+                            </div>
+                        </div>
+                        <div class="contact-card glass-card">
+                            <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+                            <div>
+                                <h3>Email</h3>
+                                <p>hello@nexus-themes.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-card glass-card">
+                            <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+                            <div>
+                                <h3>Phone</h3>
+                                <p>+1 (555) 123-4567</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <form action="#" class="contact-form glass-card scroll-reveal-right" id="contact-form">
+                        <div class="form-group grid">
+                            <div class="form-box">
+                                <label for="name">Name</label>
+                                <input type="text" id="name" name="name" class="form-input" placeholder="John Doe" required>
+                            </div>
+                            <div class="form-box">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" name="email" class="form-input" placeholder="john@example.com" required>
+                            </div>
+                        </div>
+                        <div class="form-box">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject" class="form-input" placeholder="Project Inquiry" required>
+                        </div>
+                        <div class="form-box">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" class="form-input" placeholder="Tell us about your project..." rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary glow-btn form-btn">
+                            Send Message <i class="fa-solid fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter Section -->
+        <section class="newsletter section bg-gradient text-white">
+            <div class="container newsletter-container scroll-reveal">
+                <div class="newsletter-data">
+                    <h2 class="newsletter-title">Subscribe to our newsletter</h2>
+                    <p class="newsletter-description">Get the latest updates, news, and special offers straight to your inbox.</p>
+                </div>
+                <form action="#" class="newsletter-form" id="newsletter-form">
+                    <input type="email" class="newsletter-input" placeholder="Your email address" required>
+                    <button type="submit" class="btn btn-light">Subscribe</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container grid">
+            <div class="footer-col">
+                <a href="#" class="logo footer-logo">
+                    <i class="fa-solid fa-shapes"></i> Nexus.
+                </a>
+                <p class="footer-description">
+                    Crafting premium digital experiences that empower businesses to lead in their industry.
+                </p>
+                <div class="footer-social">
+                    <a href="#" class="social-link"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#" class="social-link"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="#" class="social-link"><i class="fa-brands fa-github"></i></a>
+                    <a href="#" class="social-link"><i class="fa-brands fa-dribbble"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-col">
+                <h3 class="footer-title">Company</h3>
+                <ul class="footer-links">
+                    <li><a href="#about" class="footer-link">About Us</a></li>
+                    <li><a href="#services" class="footer-link">Services</a></li>
+                    <li><a href="#portfolio" class="footer-link">Portfolio</a></li>
+                    <li><a href="#contact" class="footer-link">Contact</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col">
+                <h3 class="footer-title">Resources</h3>
+                <ul class="footer-links">
+                    <li><a href="#" class="footer-link">Blog</a></li>
+                    <li><a href="#faq" class="footer-link">FAQ</a></li>
+                    <li><a href="#" class="footer-link">Privacy Policy</a></li>
+                    <li><a href="#" class="footer-link">Terms of Service</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col">
+                <h3 class="footer-title">Contact</h3>
+                <ul class="footer-contact">
+                    <li><i class="fa-solid fa-location-dot"></i> San Francisco, CA</li>
+                    <li><i class="fa-solid fa-envelope"></i> hello@nexus-themes.com</li>
+                    <li><i class="fa-solid fa-phone"></i> +1 (555) 123-4567</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-copy">
+            <p>&copy; 2026 Nexus. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <a href="#" class="back-top-btn" id="back-top" aria-label="Back to top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </a>
+
+    <!-- Modal Gallery -->
+    <div class="modal" id="modal">
+        <div class="modal-content">
+            <span class="modal-close" id="modal-close"><i class="fa-solid fa-xmark"></i></span>
+            <img src="" alt="Popup Image" id="modal-img" class="modal-img">
+        </div>
+    </div>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
